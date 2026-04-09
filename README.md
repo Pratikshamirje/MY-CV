@@ -1,28 +1,35 @@
 # 💼 My CV Website
 
-This is a single-page CV website built using HTML and CSS.
+A single-page CV website built using HTML and CSS. This project demonstrates semantic HTML structure, SEO meta tags, Open Graph tags, and a clean layout.
+
+---
+
+## 📌 Project Source
+This project is based on the roadmap.sh challenge:
+
+👉 https://roadmap.sh/projects/single-page-cv
+
+---
+
+## 🌐 Live Demo
+👉 https://pratikshamirje.github.io/MY-CV/
+
+---
 
 ## 🚀 Features
-- Semantic HTML structure
-- SEO Meta Tags
-- Open Graph (OG) Tags
-- Responsive layout (basic)
-- Clean UI with CSS styling
+- Semantic HTML structure (header, nav, main, section, article, footer)
+- SEO Meta Tags for better search visibility
+- Open Graph (OG) tags for social media sharing
+- Favicon included
+- Clean and simple UI using CSS
+- Single-page responsive layout
+
+---
 
 ## 🛠️ Technologies Used
 - HTML5
 - CSS3
 
+---
+
 ## 📂 Project Structure
-- index.html
-- style.css
-- favicon.ico
-
-## 🌐 Live Demo
-https://your-username.github.io/my-cv/
-
-## 📸 Screenshot
-(Add screenshot later)
-
-## 🙋‍♀️ Author
-Pratiksha Mirje
